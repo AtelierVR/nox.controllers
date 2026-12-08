@@ -45,6 +45,9 @@ namespace Nox.Controllers.Runtime {
 			if (_current == controller)
 				return true;
 
+			if (_current is UnityEngine.Object current && !current)
+				_current = null;
+
 			var canChange = true;
 			_coreAPI.EventAPI.Emit("controller_request_change", controller, new Action<object[]>(OnRequest));
 			if (!canChange) {
