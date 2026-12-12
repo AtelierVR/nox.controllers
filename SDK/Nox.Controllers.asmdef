@@ -5,7 +5,8 @@
     "Nox.CCK.Entities",
     "Nox.Players",
     "Nox.Avatars",
+    "Nox.CCK.Assets",
     "Nox.UI",
-    "UniTask"
-  ]
+    "UniTask"]
 }
+

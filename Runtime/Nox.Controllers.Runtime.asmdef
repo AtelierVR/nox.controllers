@@ -6,8 +6,7 @@
         "Nox.Controllers",
         "Nox.Editor.Panel",
         "UniTask",
-        "Nox.Avatars"
-    ],
+        "Nox.Avatars","Nox.CCK.Assets"],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
